@@ -107,6 +107,12 @@ LLM_PROVIDERS = {
         "base_url": "https://llm.ai.egi.eu/v1",
         "api_key_env": "EGI_LLM_TOKEN",
     },
+        "blablador": {
+        "label": "Blablador (alias-fast)",
+        "model_name": "alias-fast",
+        "base_url": "https://api.blablador.fz-juelich.de/v1",
+        "api_key_env": "BLABLADOR_API_KEY",
+    },
     
 }
 
@@ -136,7 +142,7 @@ model = build_model("openai")
 
 # print("YOU ARE HERE ......")
 
-logfire.configure(send_to_logfire='if-token-present')
+#logfire.configure(send_to_logfire='if-token-present')
 
 @dataclass
 class PydanticAIDeps:

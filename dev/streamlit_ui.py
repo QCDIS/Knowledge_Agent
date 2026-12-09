@@ -59,7 +59,7 @@ supabase: Client = create_client(
 
 
 # Configure logfire to suppress warnings (optional)
-logfire.configure(send_to_logfire='never')
+#logfire.configure(send_to_logfire='never')
 
 class ChatMessage(TypedDict):
     """Format of messages sent to the browser/API."""

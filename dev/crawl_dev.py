@@ -300,10 +300,10 @@ def get_pydantic_ai_docs_urls():
 
 
         # seadatanet_urls = []
-        # for i in range(850, 1000):
+        # for i in range(30, 3880):
         #     seadatanet_urls.append("https://edmed.seadatanet.org/report/" + str(i) + "/")
        
-
+        
         # icos_urls = ["https://meta.icos-cp.eu/objects/DLlJ-m63gJHSmiUipESYGuLd", 
         #         "https://meta.icos-cp.eu/objects/1IxrtKdX-IhHJdTM9UMrSsbj", 
         #         "https://meta.icos-cp.eu/objects/Mfe9bdiDJuMVXW7tIBJuJXMc",
@@ -328,22 +328,25 @@ def get_pydantic_ai_docs_urls():
         #         "https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats.html",
         #         "https://stac-browser.ifremer.fr/?.language=en"]
 
-        # with open("RI_Data/eLTER/urls.txt", "r") as file:
+        # with open("../RI_Data/eLTER/urls.txt", "r") as file:
         #     elter_urls = [line.strip() for line in file if line.strip()]
         
-        # with open("RI_Data/AnaEE/urls.txt", "r") as file:
+        # with open("../RI_Data/AnaEE/urls.txt", "r") as file:
         #     anaee_urls = [line.strip() for line in file if line.strip()]
 
-        # with open("RI_Data/ECV/urls.txt", "r") as file:
+        # with open("../RI_Data/ECV/urls.txt", "r") as file:
         #     ecv_urls = [line.strip() for line in file if line.strip()]
 
         # urls = seadatanet_urls + icos_urls + elter_urls + anaee_urls + ecv_urls + envri_urls
+
+        
         print("You are here ...")
         with open("../RI_Data/RI/explored_urls.txt", "r") as file:
             RI_urls = [line.strip() for line in file if line.strip()]
         
         #urls = RI_urls + ecv_urls
         urls = RI_urls
+        
        
 
         # urls = ["https://geo-knowledge-hub-dev-assets.s3.us-east-1.amazonaws.com/envrihub/index.html",
